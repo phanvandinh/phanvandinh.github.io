@@ -1,0 +1,57 @@
+{
+  "chung": {
+    "hào": "Đơn vị tiền thời Pháp thuộc, bằng một phần mười đồng bạc (10 xu).",
+    "xu": "Đơn vị tiền nhỏ thời Pháp thuộc, bằng một phần trăm đồng bạc.",
+    "đồng bạc": "Đồng bạc Đông Dương, tiền dùng thời Pháp thuộc.",
+    "sào": "Đơn vị đo ruộng đất; một sào Bắc Bộ bằng 360 mét vuông.",
+    "bẩm": "Tiếng mở đầu khi thưa với quan hoặc người bề trên.",
+    "lẩm bẩm": "",
+    "huyện hào": "Người có danh vọng, thế lực trong một huyện.",
+    "thẻ": "Thẻ thuế thân: giấy chứng nhận đã nộp thuế, dùng như giấy tờ tuỳ thân thời Pháp thuộc.",
+    "giời": "Trời (cách nói miền Bắc).",
+    "giăng": "Trăng (cách nói miền Bắc).",
+    "con giai": "Con trai (cách nói miền Bắc).",
+    "nhớn": "Lớn (cách nói miền Bắc).",
+    "lý trưởng": "Người đứng đầu việc hành chính của một làng thời trước.",
+    "phó lý": "Người giúp việc lý trưởng và thay lý trưởng khi cần.",
+    "chánh tổng": "Người đứng đầu một tổng, đơn vị gồm nhiều làng.",
+    "tiên chỉ": "Người đứng đầu hàng chức sắc trong làng, ngồi chiếu trên ở đình.",
+    "kỳ hào": "Những người có chức vị, thế lực trong làng.",
+    "tổng lý": "Chánh tổng và lý trưởng; chỉ chung người làm việc hàng tổng, hàng làng.",
+    "lý dịch": "Những người làm việc làng dưới quyền lý trưởng.",
+    "bá hộ": "Phẩm hàm cấp cho nhà giàu thời trước; cũng dùng để gọi người giàu có.",
+    "canh điền": "Người làm ruộng thuê, ăn ở tại nhà chủ.",
+    "trương tuần": "Người đứng đầu việc canh phòng trong làng.",
+    "văn tự": "Giấy viết tay làm bằng khi mua bán, nhượng lại ruộng đất.",
+    "tậu": "Mua thứ có giá trị lớn như ruộng, vườn, trâu, nhà.",
+    "đồn điền": "Khu đất lớn trồng cây công nghiệp, thời ấy phần nhiều của chủ Pháp."
+  },
+  "truyen": {
+    "/lao-hac/": {
+      "bòn": "Thu nhặt, góp nhặt từng chút một.",
+      "hoa lợi": "Sản vật thu được từ vườn, ruộng.",
+      "dè sẻn": "Tiêu dùng rất tiết kiệm.",
+      "sở mộ phu": "Nơi tuyển người đi làm thuê cho các đồn điền, hầm mỏ.",
+      "mồi rơm": "Nắm rơm bện chặt, giữ lửa âm ỉ để châm đóm.",
+      "đóm": "Que tre nhỏ dùng châm lửa hút thuốc lào.",
+      "bả chó": "Thức ăn tẩm thuốc độc để đánh chết chó.",
+      "củ ráy": "Củ một loài cây dại họ khoai, ăn ngứa, chỉ ăn khi đói kém."
+    },
+    "/chi-pheo/": {
+      "phó cối": "Thợ đóng cối xay.",
+      "váy đụp": "Váy vá chồng nhiều lớp.",
+      "quần nái": "Quần may bằng nái, thứ hàng dệt bằng tơ thô.",
+      "tinh sương": "Sáng sớm, lúc còn sương.",
+      "ăn vạ": "Nằm ỳ ra kêu la để bắt đền.",
+      "rạch mặt": "Tự rạch mặt mình để ăn vạ, đổ tội cho người khác.",
+      "tróc nã": "Lùng bắt.",
+      "lưu tán": "Bỏ làng đi nơi khác kiếm sống.",
+      "ẩn lậu": "Giấu giếm, không khai báo với quan trên.",
+      "thu dụng": "Nhận vào để dùng.",
+      "măng đa": "Phiếu chuyển tiền qua bưu điện (từ tiếng Pháp mandat).",
+      "nhận thực": "Xác nhận là đúng người, đúng sự thật.",
+      "nhân ngãi": "Người tình (cách nói miền Bắc).",
+      "dản dị": "Giản dị (lối viết cũ)."
+    }
+  }
+}
